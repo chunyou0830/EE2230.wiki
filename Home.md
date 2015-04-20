@@ -11,7 +11,7 @@
 3. Counters
 4. Shift Registers
 5. Stop Watches
-6. [Lab 6 Simple Calculator](https://github.com/chunyou0830/EE2230/wiki/Lab-6-Simple-Calculator)
+6. [Simple Calculator](https://github.com/chunyou0830/EE2230/wiki/Lab-6-Simple-Calculator)
 7. Electronic Clock I (Time Display)
 8. Electronic Clock II (Multi-Function)
 9. Speaker Control
