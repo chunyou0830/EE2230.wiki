@@ -8,9 +8,9 @@
 
 # Pre-labs
 1.Implement a scan function to catch the keypad press.
-1. Write the spec (inputs, outputs, and function table, state diagram) of the design.
-2. Draw the related block/logic diagram.
-3. Use Verilog to implement 1.2 and verify the design with simulation results.
+2.Write the spec (inputs, outputs, and function table, state diagram) of the design.
+3.Draw the related block/logic diagram.
+4.Use Verilog to implement 1.2 and verify the design with simulation results.
 
 # Experiments
 1. Implement the keypad press catch function with the FPGA demo board.
