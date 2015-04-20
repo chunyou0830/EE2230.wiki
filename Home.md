@@ -10,7 +10,7 @@
 2. FPGA Emulation
 3. Counters
 4. Shift Registers
-5. Stop Watches
+5. [Stop Watches](https://github.com/chunyou0830/EE2230/wiki/Lab-5-Stop-Watches)
 6. [Simple Calculator](https://github.com/chunyou0830/EE2230/wiki/Lab-6-Simple-Calculator)
 7. Electronic Clock I (Time Display)
 8. Electronic Clock II (Multi-Function)
