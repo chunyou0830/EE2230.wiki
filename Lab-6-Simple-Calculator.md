@@ -17,5 +17,5 @@
 2. Implement a single digit decimal adder using the keypad as the input, push button as the plus function, and display the results on the 14-segment display (The first two digit are the addend/augend, and the last two digits are the sum).
 3. Implement a two-digit decimal adder/subtractor.
 4. (Bonus) Implement a simple calculator for 1-digit calculation of addition, subtraction, and multiplication using the keypad as the input. When calculation, press ‘A’ for addition, ‘D’ for subtraction, and ‘B’ for multiplication.
-4.1. Use the binary addition/multiplication as the computing core.
-4.2. Include a binary-to-decimal converter as the display conversion.
+    1. Use the binary addition/multiplication as the computing core.
+    2. Include a binary-to-decimal converter as the display conversion.
