@@ -1,3 +1,4 @@
+## [Home](https://github.com/chunyou0830/EE2230/wiki)
 ## Labs Index
 1. [Introduction to Verilog RTL](https://github.com/chunyou0830/EE2230/wiki/Lab-1-Introduction-to-Verilog-HDL)
 2. [FPGA Emulation](https://github.com/chunyou0830/EE2230/wiki/Lab-2-FPGA-Emulation)
