@@ -13,7 +13,7 @@
     2. Construct Verilog RTL representation for the logics with verification.
 
 # Experiments
-1. Frequency Divider: Construct a 25-bit synchronous binary counter. Use the MSB of the counter, we can get a frequency divider which provides a 1/225 frequency output (fout) of the original clock (fcrystal, 40MHz). Construct a frequency divider of this kind.
+1. Frequency Divider: Construct a 25-bit synchronous binary counter. Use the MSB of the counter, we can get a frequency divider which provides a 1/225 frequency output (`fout`) of the original clock (`fcrystal`, 40MHz). Construct a frequency divider of this kind.
     1. Write the specification of the frequency divider.
     2. Draw the block diagram of the frequency divider.
     3. Implement the frequency divider with the following parameters.
