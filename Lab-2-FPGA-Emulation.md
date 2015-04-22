@@ -1,9 +1,11 @@
-Objective
+# Objective
 * Introduce Xilinx demo board emulation flow.
-Prerequisite
+
+# Prerequisite
 * Fundamentals of logic gates.
 * Verilog HDL representation of Logic components.
-Experiments
+
+# Experiments
 1. Emulate exp1 in lab1 (a full adder `s+cout=x+y+cin`) with the following parameters.
     * x : T1
     * y : T2
