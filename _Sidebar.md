@@ -1,0 +1,12 @@
+## Labs Index
+1. [Introduction to Verilog RTL](https://github.com/chunyou0830/EE2230/wiki/Lab-1-Introduction-to-Verilog-HDL)
+2. [FPGA Emulation](https://github.com/chunyou0830/EE2230/wiki/Lab-2-FPGA-Emulation)
+3. [Counters](https://github.com/chunyou0830/EE2230/wiki/Lab-3-Counters)
+4. [Shift Registers](https://github.com/chunyou0830/EE2230/wiki/Lab-4-Shift-Registers)
+5. [Stop Watches](https://github.com/chunyou0830/EE2230/wiki/Lab-5-Stop-Watches)
+6. [Simple Calculator](https://github.com/chunyou0830/EE2230/wiki/Lab-6-Simple-Calculator)
+7. Electronic Clock I (Time Display)
+8. Electronic Clock II (Multi-Function)
+9. Speaker Control
+10. Electric Organ
+11. LCD Display
