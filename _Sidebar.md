@@ -6,8 +6,8 @@
 4. [Shift Registers](https://github.com/chunyou0830/EE2230/wiki/Lab-4-Shift-Registers)
 5. [Stop Watches](https://github.com/chunyou0830/EE2230/wiki/Lab-5-Stop-Watches)
 6. [Simple Calculator](https://github.com/chunyou0830/EE2230/wiki/Lab-6-Simple-Calculator)
-7. Electronic Clock I (Time Display)
-8. Electronic Clock II (Multi-Function)
-9. Speaker Control
+7. [Electronic Clock I (Time Display)](https://github.com/chunyou0830/EE2230/wiki/Lab-7-Electronic-Clock-I-(Time-Display))
+8. [Electronic Clock II (Multi-Function)](https://github.com/chunyou0830/EE2230/wiki/Lab-8-Electronic-Clock-II-(Multi-functions))
+9. [Speaker Control](https://github.com/chunyou0830/EE2230/wiki/Lab-9-Speaker)
 10. Electric Organ
 11. LCD Display
