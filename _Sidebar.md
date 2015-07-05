@@ -9,5 +9,6 @@
 7. [Electronic Clock I (Time Display)](https://github.com/chunyou0830/EE2230/wiki/Lab-7-Electronic-Clock-I-(Time-Display))
 8. [Electronic Clock II (Multi-Function)](https://github.com/chunyou0830/EE2230/wiki/Lab-8-Electronic-Clock-II-(Multi-functions))
 9. [Speaker Control](https://github.com/chunyou0830/EE2230/wiki/Lab-9-Speaker)
-10. Electric Organ
-11. LCD Display
+10. [Electric Organ](https://github.com/chunyou0830/EE2230/wiki/Lab-10-Electronic-Organ)
+11. [LCD Display (1)](https://github.com/chunyou0830/EE2230/wiki/Lab-11-LCD-Display-(1))
+12. [LCD Display (2)](https://github.com/chunyou0830/EE2230/wiki/Lab-12-LCD-Display-(2))
