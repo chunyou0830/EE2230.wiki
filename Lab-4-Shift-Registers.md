@@ -8,7 +8,7 @@
 * Logic modeling in Verilog HDL.
 
 # Pre-labs
-1. Cascade eight DFFs together as the figure shown below with the input bits D=(d), output Q=(q7q6q5q4q3q2q1q0), and tie all their Cs together as clk (the divided clock). This is a serial shift register circuit. By adding a multiplexer before the first DFF, we can choose the input from outside or from q0. As the clk changes 0,1,0,1,…, let the output of LEDs be (01010101), (10101010), (01010101), (10101010), ….
+1. Cascade eight DFFs together as the figure shown below with the input bits `D=(d)`, output `Q=(q7q6q5q4q3q2q1q0)`, and tie all their Cs together as clk (the divided clock). This is a serial shift register circuit. By adding a multiplexer before the first DFF, we can choose the input from outside or from q0. As the clk changes 0,1,0,1,…, let the output of LEDs be (01010101), (10101010), (01010101), (10101010), ….
     1. Construct the Verilog RTL representation for the logics with verification
 
 ![Lab4](http://i.imgur.com/xb7ewsp.png)
